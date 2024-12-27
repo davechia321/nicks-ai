@@ -1,0 +1,50 @@
+.workflow-container {
+    width: 90%;
+    margin: 2rem auto 0 auto;
+    padding: 30px;
+    background: #F8F9FAFF;
+    border-radius: 10px;
+    border: 1px solid #9095A0FF;
+    box-shadow: 0px 4px 9px #171a1f1C, 0px 0px 2px #171a1f1F;
+    height: 240px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    .workflow-input {
+        width: 95%;
+        resize: vertical;
+        padding: 28px;
+        border: 1px solid #e5e7eb;
+        border-radius: 0.5rem;
+        background-color: #FFFFFFFF;
+        margin-top: 1.5rem;
+        margin-bottom: 2rem;
+        font-size: 20px;
+
+        &::placeholder {
+            font-size: 20px;
+        }
+
+        &:focus {
+            outline: none;
+            border-color: #007bff;
+            box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+        }
+    }
+
+    .create-btn {
+        width: 200px;
+        padding: 10px;
+        background-color: rgb(59, 59, 255);
+        color: white;
+        font-size: 25px;
+        border: none;
+        border-radius: 5px;
+
+        &:hover {
+            cursor: pointer;
+            background-color: rgb(90, 90, 255);
+        }
+    }
+}

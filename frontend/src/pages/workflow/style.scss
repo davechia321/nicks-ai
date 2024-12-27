@@ -1,0 +1,9 @@
+.main-panel {
+    display: flex;
+    margin-top: 77px;
+
+    .working-panel {
+        width: 100vw;
+        height: calc(100vh - 77px);
+    }
+}

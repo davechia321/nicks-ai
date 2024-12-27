@@ -1,0 +1,70 @@
+.board {
+    margin-top: 127px;
+
+    .agentmodellibrary-container {
+        background-color: #FFFFFF;
+        border: 1px solid #9095A0FF;
+        border-radius: 10px;
+        padding: 2rem;
+        margin: 2rem auto;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        width: 87%;
+        min-height: 720px;
+        margin-bottom: 55px;
+        margin-top: 45px;
+
+        .section-title {
+            padding-left: 10px;
+            font-size: 1.25rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        .agentmodel-card-grid {
+            display: flex;
+            gap: 2.5rem;
+            padding: 5px 10px 15px 40px;
+            justify-items: stretch;
+            flex-wrap: wrap;
+        }
+    }
+}
+
+.agentmodel-card {
+    height: 300px;
+    width: 300px;
+    border-radius: 20px;
+    border: 1px solid rgb(206, 206, 206);
+    padding: 20px;
+
+    div {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .agentmodel-image {
+        width: auto;
+        height: 120px;
+        border-radius: 6px;
+    }
+
+    .agentmodel-title {
+        font-size: 20px;
+        line-height: 30px;
+        color: #171A1FFF;
+        text-align: center;
+    }
+
+    .assistor-name {
+        color: rgb(105, 105, 105);
+        padding-top: 30px;
+        padding-left: 40px;
+    }
+
+    &:hover {
+        cursor: pointer;
+        border: 1px solid #4a48ed; //rgb(69, 61, 185);
+        box-shadow: 1px 7px 8px rgba(112, 115, 250, 0.3);
+    }
+}

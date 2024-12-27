@@ -1,0 +1,35 @@
+$symbol-color: #111111;
+$boxShadow-color : 0 5px 10px rgb(219, 219, 219);
+
+@mixin text-center {
+    text-align: center;
+}
+
+@mixin selected-button {
+    background-color: #333;
+}
+
+@mixin component-container {
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.7);
+    box-shadow: $boxShadow-color;
+    width: 300px;
+    overflow: hidden;
+}
+
+@mixin component-header {
+    background: linear-gradient(to left bottom, #e4e4e4, #ececec, #d6d6d6e7);
+    opacity: 0.7;
+    padding: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+@mixin component-body {
+    padding: 15px;
+    font-size: 14px;
+    color: #333;
+}

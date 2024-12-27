@@ -1,0 +1,74 @@
+.tool-bar {
+    width: 180px;
+    vertical-align: middle;
+    padding: 20px;
+    background-color: #f9f9f9;
+    box-shadow: 2px 5px 10px rgb(219, 219, 219);
+
+    .sub-title {
+        text-align: center;
+        font-size: 22px;
+        font-weight: 500;
+        padding: 0 0 20px 7px;
+    }
+
+    .tool-buttons {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+
+        button {
+            width: 100%;
+            padding: 9px 7px;
+            border: none;
+            border-radius: 7px;
+            background-color: rgba(123, 233, 9, 0);
+            align-items: center;
+            font-size: 14px;
+            color: #444444;
+
+            &:hover {
+                cursor: pointer;
+                background: #e7e7e7;
+            }
+        }
+
+        .control-buttons {
+            min-height: 77vh;
+
+            .adding-buttun {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                background-color: #4caf50;
+                color: white;
+
+                &:hover {
+                    background-color: #429645;
+                }
+            }
+        }
+
+        .build-buttons {
+            .no-underline {
+                text-decoration: none;
+              }
+
+            .running-btn {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                background-color: #c91212;
+                color: white;
+
+                &:hover {
+                    background-color: #9b0d0d;
+                }
+
+                .running-symbol {
+                    margin-right: 5px;
+                }
+            }
+        }
+    }
+}
