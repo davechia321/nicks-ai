@@ -25,9 +25,14 @@ class GEMINI {
         const apiKey = this.apiKey;
         const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=${apiKey}`;
         const proxyAgent = this.getAgent();
-        const response = await axios.post(apiUrl, data, {
-            httpsAgent: proxyAgent,
-        });
+        let response;
+        if (process.env.PROXY_ENABLE) {
+            response = await axios.post(apiUrl, data, {
+                httpsAgent: proxyAgent,
+            });
+        } else
+            response = await axios.post(apiUrl, data,);
+
         const generatedContent = response.data.candidates[0].content;
         const resultText = generatedContent.parts[0].text;
         return resultText;

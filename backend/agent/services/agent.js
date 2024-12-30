@@ -20,6 +20,7 @@ const agentService = {
             name: agentName,
             steps: steps
         }
+        
         agent = await agentsDA.create(agent);
 
         await agentService.addMessage({
