@@ -2,7 +2,6 @@ import React, { createContext, useState } from 'react';
 
 export const GlobalContext = createContext({});
 
-
 const initState = {
     address: "",
     stepId: 0,
@@ -13,6 +12,7 @@ const initState = {
     isLoading: true,
     workflows: [],
     currentWorkflowId: "",
+    selectedNodeId: "",
 }
 
 const ContextProvider = ({ children }) => {
@@ -28,4 +28,5 @@ const ContextProvider = ({ children }) => {
         </GlobalContext.Provider>
     );
 };
+
 export default ContextProvider

@@ -21,6 +21,7 @@ import { useTimer } from "../../utils";
 import ToolBar from "./component/toolbar";
 import { useAddress } from "@thirdweb-dev/react";
 import { useNavigate } from "react-router-dom";
+import NodeDetailPanel from "./component/node-detail-panel";
 
 const nodeTypes = {
     'assistor': AssistorNode,
@@ -37,7 +38,7 @@ function Workflow() {
 
     const { currentWorkflow } = useWorkflows();
     const { setReactFlow, saveReactFlow } = useWorkflow();
-    const timer = useTimer(1000);
+    const timer = useTimer(5000);
 
     useEffect(() => {
         if (!address) {
@@ -69,6 +70,7 @@ function Workflow() {
                     <Background variant={BackgroundVariant.Lines} />
                 </ReactFlow>
             </div>
+            <NodeDetailPanel />
         </div >
     );
 }
