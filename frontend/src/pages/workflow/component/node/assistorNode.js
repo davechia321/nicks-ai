@@ -50,12 +50,6 @@ function AssistorNode(props) {
         }
     }
 
-    const handleInput = (event) => {
-        const textarea = event.target;
-        textarea.style.height = 'auto'; // Reset height before recalculating
-        textarea.style.height = `${textarea.scrollHeight}px`; // Set to scroll height
-    };
-
     return (
         <div className="component-container" onClick={selecteNode}>
             <div className="component-header">
@@ -82,11 +76,11 @@ function AssistorNode(props) {
                     isConnectable={isConnectable}
                 />
                 <p>Name:</p>
-                <input type="text" className="body-input" onInput={handleInput} value={data.name} onChange={changeName} placeholder="input name..." />
+                <input type="text" className="body-input"  value={data.name} onChange={changeName} placeholder="input name..." />
                 <p>Instruction:</p>
-                <textarea className="body-input" onInput={handleInput} value={data.instruction} onChange={changeInstruction} placeholder="Enter some text" />
+                <textarea className="body-input" value={data.instruction} onChange={changeInstruction} placeholder="Enter some text" />
                 <p>Result-Instruction:</p>
-                <textarea className="body-input" onInput={handleInput} value={data.resultInstruction} onChange={changeResultInstruction} placeholder="Enter some text" />
+                <textarea className="body-input"  value={data.resultInstruction} onChange={changeResultInstruction} placeholder="Enter some text" />
             </div>
         </div >
     );

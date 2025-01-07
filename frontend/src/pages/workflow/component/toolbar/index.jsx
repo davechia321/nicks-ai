@@ -8,7 +8,6 @@ const ToolBar = () => {
     const { addNode } = useWorkflow();
     const { currentWorkflowId } = useWorkflows();
 
-
     return (
         <div className="tool-bar">
             <div className="sub-title">
@@ -33,7 +32,7 @@ const ToolBar = () => {
                                 <path d="M100,20 A80,80 0 1,1 99.9,20" stroke="white" stroke-width="10" fill="none" />
                                 <path d="M70,50 L70,150 L150,100 Z" fill="white" />
                             </svg>
-                            Run Workflow
+                            Run
                         </button>
                     </Link>
                 </div>

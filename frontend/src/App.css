@@ -72,14 +72,6 @@ body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-/* Footer */
-.footer {
-    text-align: center;
-    font-size: 0.9rem;
-    color: #6b7280;
-    margin-top: 2rem;
-}
-
 .text-center {
     display: flex;
     justify-content: center;
@@ -94,19 +86,14 @@ body {
     font-family: Inter;
     font-size: 24px;
     color: #FFFFFFFF;
-    /* white */
     background: #636AE8FF;
-    /* primary-500 */
     border: none;
     border-radius: 10px;
-    /* border-l */
 }
 
 .create-button:hover {
     color: #FFFFFFFF;
-    /* white */
     background: #4850E4FF;
-    /* primary-550 */
 }
 
 .section-title {
@@ -130,71 +117,29 @@ body {
     border-radius: 50%;
     animation: wave 2s infinite linear;
     transform: translate(-50%, -50%);
-  }
-  
-  @keyframes wave {
+}
+
+@keyframes wave {
     0% {
-      transform: translate(-50%, -50%) scale(0.8);
+        transform: translate(-50%, -50%) scale(0.8);
     }
+
     50% {
-      transform: translate(-50%, -50%) scale(1);
+        transform: translate(-50%, -50%) scale(1);
     }
+
     100% {
-      transform: translate(-50%, -50%) scale(0.8);
+        transform: translate(-50%, -50%) scale(0.8);
     }
-  }
-
-/* .ai-card {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    background-color: #f3f4f6;
-    padding: 1rem;
-    border-radius: 0.5rem;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-    transition: transform 0.2s ease;
 }
-
-.ai-card:hover {
-    transform: scale(1.05);
-}
-
-.card-image {
-    background-color: #d1d5db;
-    width: 4rem;
-    height: 4rem;
-    border-radius: 50%;
-    margin-bottom: 0.5rem;
-}
-
-.card-title {
-    font-weight: 600;
-    font-size: 0.9rem;
-} */
 
 /* Responsive Design */
 
 /* For small screens (phones) */
 @media (max-width: 600px) {
 
-    .workflow-container,
-    .ai-library-container {
-        width: 95%;
-        padding: 1rem;
-    }
-
     .workflow-steps {
         flex-direction: column;
-    }
-
-    .step-circle {
-        width: 2rem;
-        height: 2rem;
-    }
-
-    .step-title {
-        font-size: 0.7rem;
-        margin-top: 0.3rem;
     }
 
     .workflow-input {
@@ -208,33 +153,13 @@ body {
         width: 140px;
         font-size: 18px;
     }
-
-    .ai-card-grid {
-        grid-template-columns: 1fr;
-        gap: 0.5rem;
-    }
 }
 
 /* For medium screens (tablets) */
 @media (min-width: 601px) and (max-width: 1024px) {
 
-    .workflow-container,
-    .ai-library-container {
-        width: 90%;
-        padding: 1.5rem;
-    }
-
     .workflow-steps {
         justify-content: space-around;
-    }
-
-    .step-circle {
-        width: 2.2rem;
-        height: 2.2rem;
-    }
-
-    .step-title {
-        font-size: 0.75rem;
     }
 
     .workflow-input {
@@ -248,33 +173,13 @@ body {
         width: 150px;
         font-size: 20px;
     }
-
-    .ai-card-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 0.8rem;
-    }
 }
 
 /* For large screens (desktops) */
 @media (min-width: 1025px) {
 
-    .workflow-container,
-    .ai-library-container {
-        width: 87%;
-        padding: 2rem;
-    }
-
     .workflow-steps {
         justify-content: space-between;
-    }
-
-    .step-circle {
-        width: 2.5rem;
-        height: 2.5rem;
-    }
-
-    .step-title {
-        font-size: 0.8rem;
     }
 
     .workflow-input {
@@ -287,10 +192,5 @@ body {
     .create-button {
         width: 165px;
         font-size: 24px;
-    }
-
-    .ai-card-grid {
-        grid-template-columns: repeat(5, 1fr);
-        gap: 1rem;
     }
 }

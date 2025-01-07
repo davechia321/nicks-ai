@@ -19,16 +19,16 @@ const NodeDetailPanel = () => {
             instruction: currentNode && currentNode.data.instruction,
             resultInstruction: currentNode && currentNode.data.resultInstruction,
         })
-    }, [selectedNodeId])
+    }, [selectedNodeId, data])
 
-    useEffect(() => {
-        const currentNode = reactFlowInstance.getNodes().find((node) => node.id === selectedNodeId && selectedNodeId);
-        setData({
-            name: currentNode && currentNode.data.name,
-            instruction: currentNode && currentNode.data.instruction,
-            resultInstruction: currentNode && currentNode.data.resultInstruction,
-        })
-    }, [timer])
+    // useEffect(() => {
+    //     const currentNode = reactFlowInstance.getNodes().find((node) => node.id === selectedNodeId && selectedNodeId);
+    //     setData({
+    //         name: currentNode && currentNode.data.name,
+    //         instruction: currentNode && currentNode.data.instruction,
+    //         resultInstruction: currentNode && currentNode.data.resultInstruction,
+    //     })
+    // }, [timer])
 
     const updateNodeData = (selectedNodeId, data) => {
         reactFlowInstance.updateNodeData(selectedNodeId, data);
@@ -52,21 +52,15 @@ const NodeDetailPanel = () => {
         setData((prev) => ({ ...prev, resultInstruction: e.target.value }));
     }
 
-    const handleInput = (event) => {
-        const textarea = event.target;
-        textarea.style.height = 'auto'; // Reset height before recalculating
-        textarea.style.height = `${textarea.scrollHeight}px`; // Set to scroll height
-    };
-
     return (
         <div className="detail-panel">
             <div className="node-detail-panel">
                 <p>Name:</p>
-                <input type="text" className="body-input" onInput={handleInput} value={data && data.name} onChange={(e) => changeName(e)} placeholder="input name..." />
+                <input type="text" className="body-input" value={data && data.name} onChange={(e) => changeName(e)} placeholder="input name..." />
                 <p>Instruction:</p>
-                <textarea className="body-input" onInput={handleInput} value={data && data.instruction} onChange={(e) => changeInstruction(e)} placeholder="Enter some text" />
+                <textarea className="body-input" value={data && data.instruction} onChange={(e) => changeInstruction(e)} placeholder="Enter some text" />
                 <p>Result-Instruction:</p>
-                <textarea className="body-input" onInput={handleInput} value={data && data.resultInstruction} onChange={(e) => changeResultInstruction(e)} placeholder="Enter some text" />
+                <textarea className="body-input" value={data && data.resultInstruction} onChange={(e) => changeResultInstruction(e)} placeholder="Enter some text" />
             </div>
         </div>
     )
