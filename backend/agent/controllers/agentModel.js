@@ -4,7 +4,6 @@ const { agentModelService } = require("../services");
 const agentModelContoller = {
     initConfig: async () => {
         AgentModels.map(async (AgentModel) => await agentModelService.add(AgentModel));
-        // await agentModelService.add(AgentModel);
     },
     getAgentModels: async (req, res) => {
         const result = await agentModelService.gets();

@@ -1,11 +1,10 @@
 const mongoose = require("mongoose");
 require("dotenv").config();
 
-const dbConnect = async (dbName = process.env.DBNAME) => {
+const dbConnect = async () => {
     try {
-        console.log("dbname: ", dbName)
         const BaseURI = "mongodb://127.0.0.1:27017/"
-        await mongoose.connect(BaseURI + dbName, {
+        await mongoose.connect(BaseURI + 'nicks-ai', {
             useNewUrlParser: true,
             useUnifiedTopology: true,
             serverSelectionTimeoutMS: 30000,

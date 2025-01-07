@@ -18,7 +18,6 @@ const AgentModelsSchema = new Schema({
     assistors: [AssistorSchema],
 })
 
-
 const AgentModels = mongoose.model("AgentModels", AgentModelsSchema);
 
 module.exports = AgentModels;

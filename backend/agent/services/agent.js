@@ -79,7 +79,6 @@ const agentService = {
         await agentsDA.delete({ id });
     },
     deleteAgentByAgentModelId: async (agentModelId) => {
-        console.log("deleteAgentByAgentModelId", agentModelId);
         await agentsDA.delete({ agentModelId: agentModelId });
     }
 }
