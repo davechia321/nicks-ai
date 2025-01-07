@@ -14,7 +14,6 @@ const PORT = 9000
 const main = async () => {
     await dbConnect();
 
-    // init
     await agentModelContoller.initConfig()
     app.use("/api", routers);
 
