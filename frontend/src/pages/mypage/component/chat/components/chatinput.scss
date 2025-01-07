@@ -1,3 +1,5 @@
+@import '../../../../../App.scss';
+
 .chat-input-panel {
     display: flex;
     align-items: center;
@@ -7,20 +9,10 @@
 
     .chat-input {
         flex-grow: 1;
-        border: 1px solid #ddd;
-        border-radius: 5px;
         padding: 10px;
         font-size: 16px;
         margin-right: 10px;
-        outline: none;
-        transition: border-color 0.2s ease;
-
-        &:focus {
-            // border-color: #007bff;
-            outline: none;
-            border-color: #007bff;
-            box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
-        }
+        @include input;
     }
 
     .input-actions {
@@ -28,26 +20,10 @@
         gap: 10px;
 
         .send-button {
-            background-color: #007bff;
-            color: #fff;
-            border: none;
-            border-radius: 5px;
             padding: 10px;
             font-size: 16px;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: background-color 0.2s ease;
 
-            &:hover:not(:disabled) {
-                background-color: #0056b3;
-            }
-        }
-
-        .send-button:disabled {
-            background-color: #ccc;
-            cursor: not-allowed;
+            @include blue-button;
         }
     }
 }

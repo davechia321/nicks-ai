@@ -1,8 +1,10 @@
+@import '../../../../App.scss';
+
 .detail-panel {
-    width: 300px;
+    width: 280px;
     height: 70vh;
     position: relative;
-    padding: 50px;
+    padding: 30px;
     background-color: #f7f7f7;
 
     &[data-state=false] {
@@ -18,13 +20,7 @@
     width: 252px !important;
     padding: 8px;
     border: 1px solid #ccc;
-    border-radius: 4px;
-    font-family: sans-serif;
-
-    width: '100%';
-    overflow: 'hidden';
-    resize: 'none';
-    min-height: '100px';
+    @include input;
 
     &:focus {
         outline: none;

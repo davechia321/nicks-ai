@@ -1,7 +1,7 @@
 @import '../../../../App.scss';
 
 .sidebar {
-    width: 250px;
+    min-width: 200px;
     padding: 15px;
     display: block;
     text-align: center;
@@ -13,14 +13,14 @@
         width: 100%;
         padding: 10px 8px;
         border: none;
-        border-radius: 7px;
+        border-radius: 5px;
         background-color: rgba(123, 233, 9, 0);
         align-items: center;
         font-size: 15px;
         color: #444444;
 
         &:hover {
-            background: #e7e7e7;
+            background-color: #e7e7e7;
             cursor: pointer;
         }
     }
@@ -28,20 +28,14 @@
     .sidebar-header {
         .hide-symbol {
             color: $symbol-color;
-
-            &:hover {
-                cursor: pointer;
-                background-color: #e7e7e7;
-                color: red;
-            }
         }
     }
 
     .history-section {
-        padding-top: 50px;
+        padding-top: 30px;
 
         .workflow-historys {
-            height: 680px;
+            height: 677px;
             overflow-y: scroll;
         }
     }
@@ -92,7 +86,7 @@
     }
 
     &:hover {
-        background: #e7e7e7;
+        background-color: #e7e7e7;
         cursor: pointer;
 
         .tooltip {

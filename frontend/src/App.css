@@ -12,20 +12,15 @@ body {
 
 /* Workflow Section */
 .workflow-container {
-    /* width: 1650px; */
     width: 87%;
     margin: 2rem auto;
     padding: 32px;
     background: #F8F9FAFF;
-    /* neutral-150 */
     border-radius: 10px;
-    /* border-l */
     border-width: 1px;
     border-color: #9095A0FF;
-    /* neutral-500 */
     border-style: solid;
     box-shadow: 0px 4px 9px #171a1f1C, 0px 0px 2px #171a1f1F;
-    /* shadow-m */
     height: 255px;
 }
 
@@ -38,7 +33,7 @@ body {
 
 .step-circle {
     background-color: #3b82f6;
-    color: white;
+    color: #fff;
     width: 2.5rem;
     height: 2.5rem;
     border-radius: 50%;
@@ -57,12 +52,11 @@ body {
 .workflow-input {
     min-width: 96%;
     max-width: 96%;
-    /* padding: 0.75rem; */
     padding: 28px;
     border: 1px solid #e5e7eb;
     border-radius: 0.5rem;
     margin-bottom: 1rem;
-    background-color: #FFFFFFFF;
+    background-color: #fff;
     margin-top: 30px;
     font-size: 20px;
 }
@@ -85,14 +79,14 @@ body {
     justify-content: center;
     font-family: Inter;
     font-size: 24px;
-    color: #FFFFFFFF;
+    color: #fff;
     background: #636AE8FF;
     border: none;
     border-radius: 10px;
 }
 
 .create-button:hover {
-    color: #FFFFFFFF;
+    color: #fff;
     background: #4850E4FF;
 }
 

@@ -64,21 +64,8 @@
 }
 
 .body-input {
-  width: 252px !important;
+  width: 252px;
   padding: 8px;
   border: 1px solid #ccc;
-  border-radius: 4px;
-  font-family: sans-serif;
-  height: auto;
-
-  width: '100%';
-  overflow: 'hidden';
-  resize: 'none';
-  minHeight: '100px';
-
-  &:focus {
-    outline: none;
-    border-color: #007bff;
-    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
-  }
+  @include input;
 }

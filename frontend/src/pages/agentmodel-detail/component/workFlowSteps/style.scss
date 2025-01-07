@@ -1,6 +1,8 @@
+@import '../../../../App.scss';
+
 .workflow-container {
     width: 90%;
-    margin: 2rem auto 0 auto;
+    margin: 2rem auto 2rem auto;
     padding: 30px;
     background: #F8F9FAFF;
     border-radius: 10px;
@@ -15,36 +17,20 @@
         width: 95%;
         resize: vertical;
         padding: 28px;
-        border: 1px solid #e5e7eb;
-        border-radius: 0.5rem;
-        background-color: #FFFFFFFF;
-        margin-top: 1.5rem;
-        margin-bottom: 2rem;
-        font-size: 20px;
+        margin: 1.5rem auto;
+        @include input;
 
         &::placeholder {
             font-size: 20px;
-        }
-
-        &:focus {
-            outline: none;
-            border-color: #007bff;
-            box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+            font-family: $input-font-family;
         }
     }
 
     .create-btn {
         width: 200px;
-        padding: 10px;
-        background-color: rgb(59, 59, 255);
-        color: white;
+        padding: 5px;
         font-size: 25px;
-        border: none;
-        border-radius: 5px;
 
-        &:hover {
-            cursor: pointer;
-            background-color: rgb(90, 90, 255);
-        }
+        @include blue-button;
     }
 }

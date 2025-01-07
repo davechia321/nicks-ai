@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const serverProvider = {
-    serverUrl: "http://89.221.224.50:9000/api",
+    serverUrl: "http://localhost:9000/api",
     createAgent: async (data) => {
         const response = await axios.post(serverProvider.serverUrl + "/agent", data);
         return response.data;

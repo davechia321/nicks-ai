@@ -3,6 +3,7 @@ import { BrowserRouter as Router, Route, Routes } from 'react-router-dom'
 import { ThirdwebProvider } from '@thirdweb-dev/react';
 import { ReactFlowProvider } from "@xyflow/react";
 import './App.css';
+import './App.scss'
 
 import { arbitrum_sepolia } from './blockchain/thirdweb-networks';
 
@@ -12,7 +13,6 @@ import Dashboard from './pages/dashboard';
 import Workflow from './pages/workflow';
 import AgentModelDetail from './pages/agentmodel-detail';
 import MainPage from './pages/mypage';
-
 
 const App = () => {
     return (

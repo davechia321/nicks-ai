@@ -13,7 +13,7 @@
         padding: 10px;
         border: none;
         border-radius: 5px;
-        background-color: #FFF;
+        background-color: #fff;
         position: relative;
 
         &:hover {
@@ -41,10 +41,9 @@
         }
     }
 
-
     .create-btn {
         background-color: hsl(44, 93%, 54%);
-        color: white;
+        color: #fff;
 
         &:hover {
             background-color: #e4b125a9;

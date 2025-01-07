@@ -19,16 +19,16 @@ const NodeDetailPanel = () => {
             instruction: currentNode && currentNode.data.instruction,
             resultInstruction: currentNode && currentNode.data.resultInstruction,
         })
-    }, [selectedNodeId, data])
+    }, [selectedNodeId])
 
-    // useEffect(() => {
-    //     const currentNode = reactFlowInstance.getNodes().find((node) => node.id === selectedNodeId && selectedNodeId);
-    //     setData({
-    //         name: currentNode && currentNode.data.name,
-    //         instruction: currentNode && currentNode.data.instruction,
-    //         resultInstruction: currentNode && currentNode.data.resultInstruction,
-    //     })
-    // }, [timer])
+    useEffect(() => {
+        const currentNode = reactFlowInstance.getNodes().find((node) => node.id === selectedNodeId && selectedNodeId);
+        setData({
+            name: currentNode && currentNode.data.name,
+            instruction: currentNode && currentNode.data.instruction,
+            resultInstruction: currentNode && currentNode.data.resultInstruction,
+        })
+    }, [timer])
 
     const updateNodeData = (selectedNodeId, data) => {
         reactFlowInstance.updateNodeData(selectedNodeId, data);
