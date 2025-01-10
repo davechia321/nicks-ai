@@ -1,11 +1,11 @@
 .detail-page {
-    margin-top: 76px;
-    min-height: calc(100vh - 117px);
-    padding: 20px;
-    padding-bottom: 0;
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
+    min-height: calc(100vh - 117px);
+    margin-top: 76px;
+    padding: 20px;
+    padding-bottom: 0;
 
     .detail-board {
         width: 90%;
@@ -17,7 +17,7 @@
         align-items: center;
         justify-content: center;
 
-        .agentmodel-detail {
+        .model-detail {
             display: flex;
             flex: 1;
             flex-direction: column;
@@ -33,27 +33,11 @@
             }
         }
 
-        .agentmodel-img {
+        .model-img {
             img {
                 border-radius: 10px;
                 height: 380px;
             }
         }
-    }
-}
-
-.back-btn {
-    display: inline-block;
-    z-index: 10;
-    position: relative;
-    top: 9vh;
-    left: 1vw;
-    border-radius: 10px;
-    color: rgb(105, 105, 105);
-
-    &:hover {
-        cursor: pointer;
-        background: linear-gradient(to right, #3316b6, #2518e4, #f70000);
-        background-clip: text;
     }
 }

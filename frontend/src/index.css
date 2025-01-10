@@ -8,27 +8,27 @@ body {
 }
 
 ::-webkit-scrollbar {
-  width: 4px;
-  height: 4px;
+  width: 7px;
+  height: 7px;
 }
 
 ::-webkit-scrollbar-track {
-  border-radius: 4px;
+  border-radius: 5px;
   box-shadow: inset 1px 1px 5px rgb(204, 204, 204);
 }
 
 ::-webkit-scrollbar-thumb {
   border-radius: 7px;
-  background-color: rgb(209, 209, 209);
+  background-color: #d6d6d6;
   box-shadow: inset 1px 2px 5px rgb(197, 197, 197);
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  cursor: pointer;
+  background-color: #bbb;
 }
 
 ::-webkit-scrollbar-thumb:active {
-  background-color: rgb(197, 197, 197);
+  background-color: #8e8e8e;
 }
 
 code {

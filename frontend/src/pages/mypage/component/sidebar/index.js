@@ -19,7 +19,7 @@ const SideBar = () => {
     }, [])
 
     const toLibrary = () => {
-        navigate('/')
+        navigate('/model-library')
     }
 
     return (

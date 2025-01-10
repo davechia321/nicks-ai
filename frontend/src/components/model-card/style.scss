@@ -1,0 +1,38 @@
+.model-card {
+    height: 300px;
+    width: 300px;
+    border-radius: 20px;
+    border: 1px solid rgb(206, 206, 206);
+    padding: 20px;
+
+    div {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .model-image {
+        width: auto;
+        height: 120px;
+        border-radius: 6px;
+    }
+
+    .model-title {
+        font-size: 20px;
+        line-height: 30px;
+        color: #171A1FFF;
+        text-align: center;
+    }
+
+    .assistor-name {
+        color: rgb(105, 105, 105);
+        padding-top: 30px;
+        padding-left: 40px;
+    }
+
+    &:hover {
+        cursor: pointer;
+        border: 1px solid #4a48ed; //rgb(69, 61, 185);
+        box-shadow: 1px 7px 8px rgba(112, 115, 250, 0.3);
+    }
+}

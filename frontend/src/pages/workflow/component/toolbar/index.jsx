@@ -1,7 +1,7 @@
 import React from "react";
 import './style.scss';
 import useWorkflow from "../../../../hooks/workflow";
-import { Link, useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 import useWorkflows from "../../../../hooks/workflows";
 
 const ToolBar = () => {
@@ -32,7 +32,7 @@ const ToolBar = () => {
                                 <path d="M100,20 A80,80 0 1,1 99.9,20" stroke="white" stroke-width="10" fill="none" />
                                 <path d="M70,50 L70,150 L150,100 Z" fill="white" />
                             </svg>
-                            Run
+                            Run Workflow
                         </button>
                     </Link>
                 </div>

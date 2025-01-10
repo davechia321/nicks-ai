@@ -1,0 +1,16 @@
+.section-title {
+    padding-left: 30px;
+    font-size: 1.25rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.card-grid {
+    display: flex;
+    justify-items: stretch;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 2.5rem;
+    padding: 10px 0px;
+    padding-left: 5rem;
+}

@@ -11,17 +11,12 @@ const AgentModelDetail = () => {
     const { state } = useContext(GlobalContext);
     const currentAgentModel = state.agentModels.find(agent => agent.id === id)
 
-    const back = () => {
-        navigate(-1);
-    }
-
 
     return (
         <>
-            <div className="back-btn" onClick={back}>Go back</div>
             <div className="detail-page">
                 <div className="detail-board">
-                    <div className="agentmodel-detail">
+                    <div className="model-detail">
                         {
                             !currentAgentModel ? <p>Agent Model not found.</p> :
                                 <>
@@ -38,7 +33,7 @@ const AgentModelDetail = () => {
                                 </>
                         }
                     </div>
-                    <div className="agentmodel-img">
+                    <div className="model-img">
                         <img src="/images/card-img.jpg" alt="" />
                     </div>
                 </div>

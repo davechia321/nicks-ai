@@ -13,13 +13,12 @@ const WorkflowSteps = ({ id }) => {
   const { changeAgent } = useAgents();
 
   const createIdea = async () => {
-    if (!idea.trim()) {
-      return;
-    }
+    if (!idea.trim()) return;
+
     const agentModelId = id;
     const agent = await createAgent(idea, agentModelId);
     changeAgent(agent.id);
-    navigate(`/mypage`)
+    navigate(`/mypage`);
   }
 
   const createWorkflow = (id) => {

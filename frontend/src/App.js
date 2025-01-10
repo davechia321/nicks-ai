@@ -7,12 +7,13 @@ import './App.scss'
 
 import { arbitrum_sepolia } from './blockchain/thirdweb-networks';
 
-import Header from './components/header'
 import ContextProvider from './context';
+import Header from './components/header'
 import Dashboard from './pages/dashboard';
+import MainPage from './pages/mypage';
 import Workflow from './pages/workflow';
 import AgentModelDetail from './pages/agentmodel-detail';
-import MainPage from './pages/mypage';
+import AgentModelLibrary from './pages/agentmodel-library';
 
 const App = () => {
     return (
@@ -24,8 +25,9 @@ const App = () => {
                         <Routes>
                             <Route path='/' element={<Dashboard />} />
                             <Route path='/contribute' element={<Workflow />} />
-                            <Route path='/agentmodel-detail/:id' element={<AgentModelDetail />} />
+                            <Route path='/model-detail/:id' element={<AgentModelDetail />} />
                             <Route path='/mypage' element={<MainPage />} />
+                            <Route path='/model-library' element={<AgentModelLibrary />} />
                         </Routes>
                     </Router>
                 </ContextProvider>

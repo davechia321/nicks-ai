@@ -2,8 +2,8 @@
 
 .workflow-container {
     width: 90%;
-    margin: 2rem auto 2rem auto;
-    padding: 30px;
+    margin: 2rem 0;
+    padding: 30px 40px;
     background: #F8F9FAFF;
     border-radius: 10px;
     border: 1px solid #9095A0FF;
@@ -14,7 +14,7 @@
     justify-content: center;
 
     .workflow-input {
-        width: 95%;
+        width: 100%;
         resize: vertical;
         padding: 28px;
         margin: 1.5rem auto;
