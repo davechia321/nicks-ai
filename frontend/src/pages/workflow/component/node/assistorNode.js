@@ -76,11 +76,11 @@ function AssistorNode(props) {
                     isConnectable={isConnectable}
                 />
                 <p>Name:</p>
-                <input type="text" className="body-input"  value={data.name} onChange={changeName} placeholder="input name..." />
+                <input type="text" className="node-input"  value={data.name} onChange={changeName} placeholder="input name..." />
                 <p>Instruction:</p>
-                <textarea className="body-input" value={data.instruction} onChange={changeInstruction} placeholder="Enter some text" />
+                <textarea className="node-input" value={data.instruction} onChange={changeInstruction} placeholder="Enter some text" />
                 <p>Result-Instruction:</p>
-                <textarea className="body-input"  value={data.resultInstruction} onChange={changeResultInstruction} placeholder="Enter some text" />
+                <textarea className="node-input"  value={data.resultInstruction} onChange={changeResultInstruction} placeholder="Enter some text" />
             </div>
         </div >
     );

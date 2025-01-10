@@ -12,19 +12,16 @@
     }
 }
 
-.none {
-    display: none;
-}
-
-.body-input {
+.node-input {
     width: 252px !important;
     padding: 8px;
-    border: 1px solid #ccc;
     @include input;
+}
 
-    &:focus {
-        outline: none;
-        border-color: #007bff;
-        box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
-    }
+.autosize-textarea {
+    width: 252px !important;
+    padding: 8px;
+    resize: none;
+    overflow: hidden;
+    @include input;
 }

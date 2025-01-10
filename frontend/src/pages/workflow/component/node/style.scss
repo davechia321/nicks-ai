@@ -39,10 +39,6 @@
       }
     }
 
-    textarea.body-input {
-      resize: vertical;
-    }
-
     &:focus {
       color: red !important;
       background-color: black;
@@ -63,9 +59,9 @@
   }
 }
 
-.body-input {
+.node-input {
   width: 252px;
   padding: 8px;
-  border: 1px solid #ccc;
+  resize: none;
   @include input;
 }
